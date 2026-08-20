@@ -3,7 +3,8 @@
 A native Plex client for iPhone, CarPlay and Apple Watch — built in SwiftUI with the
 Liquid Glass design language.
 
-**[interteno.com](https://interteno.com)** · [Privacy](https://interteno.com/privacy.html) ·
+**[interteno.com](https://interteno.com)** · [Discord](https://discord.gg/eVjTwPbjvg) ·
+[Privacy](https://interteno.com/privacy.html) ·
 [Join the TestFlight beta](https://testflight.apple.com/join/4dQa8bMH)
 
 > **This repository is Interteno's issue tracker.** It holds no source code — the app
@@ -45,11 +46,20 @@ either of us reached for first.
 
 ## Questions, ideas and everything else
 
-Use [Discussions](https://github.com/Sproglet/Interteno/discussions) for "how do I…",
-"is this meant to work like this?", or anything you'd rather talk through before filing.
+**[Discord](https://discord.gg/eVjTwPbjvg)** is the quickest way to get a reply, and the
+best place if you're not sure whether what you're seeing is a bug yet. Confirmed bugs
+still get filed here as issues, so they can be searched and closed when fixed rather than
+scrolling away in chat.
+
+[Discussions](https://github.com/Sproglet/Interteno/discussions) works too, if you'd
+rather keep it on GitHub.
 
 Anything involving your account, your server's address, or payment should go to
-**support@losprog.com** rather than a public issue.
+**support@losprog.com** rather than a public issue or a public chat.
+
+> [!WARNING]
+> This applies on Discord as well: never paste your Plex token or `plex.direct` hostname
+> into chat. Messages containing them are blocked automatically, but don't rely on that.
 
 ---
 
