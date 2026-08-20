@@ -1,0 +1,51 @@
+name: Feature request
+description: Suggest something Interteno should do
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. If you'd rather talk it through first, open a
+        [discussion](https://github.com/Sproglet/Interteno/discussions) instead.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: >
+        The situation rather than the solution — what you're trying to get done, and what
+        makes it awkward today. It often turns out there's a better fix than the one either
+        of us thought of first.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What did you have in mind?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options:
+        - Video playback
+        - Music playback
+        - Library browsing or search
+        - Downloads / offline
+        - Dashboard
+        - CarPlay
+        - Apple Watch
+        - Widgets
+        - iPad
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: prior-art
+    attributes:
+      label: Does another app do this well?
+      description: Optional. A screenshot or the name of the app and where to find it is plenty.

@@ -1,0 +1,118 @@
+name: Bug report
+description: Something in Interteno isn't working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        **Please don't paste your Plex token, your server's address, or your account email.**
+        Issues here are public and indexed by search engines. A Plex token gives anyone
+        full access to your library. If a detail like that matters to the report, email
+        support@losprog.com instead and reference this issue.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: What you were doing, what you expected, and what happened instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Music tab
+        2. Tap an album
+        3. ...
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Interteno version
+      description: "Settings ▸ About ▸ Version — please include the build number in brackets."
+      placeholder: 1.0 (241)
+    validations:
+      required: true
+
+  - type: input
+    id: ios-version
+    attributes:
+      label: iOS version
+      description: Settings app ▸ General ▸ About ▸ Software Version.
+      placeholder: "26.1"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: iPhone 15 Pro
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options:
+        - Video playback
+        - Music playback
+        - Library browsing or search
+        - Downloads / offline
+        - Sign-in or connecting to a server
+        - Dashboard
+        - CarPlay
+        - Apple Watch
+        - Widgets
+        - Something else
+    validations:
+      required: true
+
+  - type: dropdown
+    id: demo-mode
+    attributes:
+      label: Does it also happen in demo mode?
+      description: >
+        Demo mode runs against built-in sample content with no server involved, so this
+        one answer usually tells me whether the bug is in the app or in how it's talking
+        to your server. Reachable from the sign-in screen.
+      options:
+        - "Yes — it happens in demo mode too"
+        - "No — demo mode is fine"
+        - Haven't tried
+        - Not applicable
+    validations:
+      required: true
+
+  - type: input
+    id: server-version
+    attributes:
+      label: Plex Media Server version
+      description: "Shown in Settings under your server's name, or in Plex Web ▸ Settings ▸ General. Skip if the problem is in demo mode."
+      placeholder: 1.41.3.9314
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How is the app reaching your server?
+      description: "Settings shows this under your server's name — Local, Remote or Relay."
+      options:
+        - Local (same network)
+        - Remote
+        - Relay
+        - Direct connect (I typed the address myself)
+        - Not sure
+        - Not applicable (demo mode)
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or a screen recording
+      description: Optional, but they help enormously — especially for anything about layout or playback. Drag files in here.

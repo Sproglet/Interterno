@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private support
+    url: mailto:support@losprog.com
+    about: Anything involving your account, your server's address, or payment. Please don't put those in a public issue.
+  - name: Questions and general discussion
+    url: https://github.com/Sproglet/Interteno/discussions
+    about: How do I…? Is this supposed to work like this? Ideas you want to talk through before filing.
